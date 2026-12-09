@@ -23,4 +23,4 @@ class Solution(object):
 sol=Solution()
 s="anagram"
 t="gramana"
-(f"Is it anagram: {'Yes' if sol.isAnagram(s, t) else 'NO'}")
+print(f"Is it anagram: {'Yes' if sol.isAnagram(s, t) else 'NO'}")
